@@ -1,0 +1,5 @@
+# Identity-looking columns this adapter is allowed to keep. Checked in CI by openpak/.github scripts/dedup-lint.py.
+# One entry per line: table.column  # reason. Every entry needs a reason. Caches are also watched nightly by
+# openpak-dedup-check (md5 compare against the account core, board card openpak/prds#131).
+mario_kart_wii_ghosts.country  # ghost record data shipped to the game (race data, not account identity); owner decision 2026-11-05 on WFC game data
+mario_kart_wii_ghosts.mii_name  # Mii name stored inside a ghost record as the game wrote it; game data, erased with the account
