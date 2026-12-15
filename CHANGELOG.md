@@ -1,5 +1,12 @@
 # Changelog
 
+## v0.9.3 - 2026-12-15
+
+- Harden `common.IPFormatToInt` and `common.IPFormatBytes` to parse IPv4, IPv4-mapped IPv6, pure IPv6, and malformed inputs safely without panicking.
+- Add NAT classification and compatibility helpers (`common.NATClass*`, `common.NormalizeNATClass`, `common.MergeNATClass`, `common.NATCompatible`).
+- Add `common.QR2ChallengeResponse` and non-panicking `common.LookupLoadedGameInfoByName`.
+- Extend `wfcapi.QR2Request` and `qr2client` with optional NAT class fields (`ProcessNATNEGReportWithNAT`, `ReportNATClass`) and group-host checks (`IsGroupHost`).
+
 ## v0.9.1 - 2026-11-05
 
 - Test fix only: the PROXY listener test could dial after the listener closed and panic (CI on v0.9.0). Library code unchanged.
